@@ -4,8 +4,8 @@ import "./index.css";
 import App from "./App.tsx";
 import { createBrowserRouter, RouterProvider } from "react-router";
 import Login from "./components/Login.tsx";
-import Home from "./components/Home.tsx";
 import { Provider } from "jotai";
+import Signup from "./components/Signup.tsx";
 
 const router = createBrowserRouter([
   {
@@ -17,8 +17,12 @@ const router = createBrowserRouter([
     element: <Login />,
   },
   {
+    path: "/signup",
+    element: <Signup />
+  },
+  {
     path: "/home",
-    element: <Home />,
+    element: <App />,
   },
 ]);
 
