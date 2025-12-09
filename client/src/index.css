@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  overflow-x: scroll;
+}
+
+.shadow-bottom {
+  box-shadow: 0 4px 6px -1px rgba(255, 255, 255, 0.8);
+}
+
+.slider-bass {
+  background: linear-gradient(
+    to right,
+    #ef4444 0%,
+    #ef4444 50%,
+    #374151 50%,
+    #374151 100%
+  ) !important;
+}
